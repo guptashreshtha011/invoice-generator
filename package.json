@@ -1,0 +1,26 @@
+{
+  "name": "shutter-pixels-invoice-generator",
+  "version": "1.0.0",
+  "description": "Elegant invoice generator website inspired by Shutter Pixels design",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "build": "echo 'Static site — no build step required'"
+  },
+  "keywords": [
+    "invoice",
+    "generator",
+    "html",
+    "css",
+    "javascript",
+    "shutter-pixels"
+  ],
+  "author": "Shreshtha Gupta",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {
+    "html2pdf.js": "^0.10.1"
+  }
+}

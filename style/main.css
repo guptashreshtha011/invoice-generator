@@ -1,0 +1,215 @@
+:root {
+  --text: #111;
+  --muted: #666;
+  --border: #ddd;
+  --bg: #f7f7f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Poppins, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  margin: 0;
+  padding: 24px;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr 1fr;
+}
+
+h1, h2, h3 {
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.btns {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  background: #111;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #fff;
+  color: #111;
+}
+
+/* Invoice styles */
+.invoice {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 24px;
+  color: #000;
+}
+
+.inv-header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.brand {
+  font-size: 20px;
+  letter-spacing: 1.2px;
+  font-weight: 700;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0;
+}
+
+.meta > div {
+  width: 48%;
+}
+
+.section-title {
+  font-weight: 600;
+  margin: 14px 0 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: #fafafa;
+  font-weight: 600;
+}
+
+.totals {
+  margin-top: 12px;
+  width: 100%;
+}
+
+.totals tr td:first-child {
+  color: var(--muted);
+}
+
+.flex-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.payment, .contact {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  flex: 1;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+@media print {
+  body {
+    background: #fff;
+    padding: 0;
+  }
+  .container {
+    display: block;
+  }
+  .card, .btns {
+    display: none;
+  }
+  .invoice {
+    border: none;
+  }
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('../assets/fonts/Poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('../assets/fonts/Poppins-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('../assets/fonts/Poppins-Bold.ttf') format('truetype');
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'Roboto Mono';
+  src: url('../assets/fonts/RobotoMono-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('../assets/fonts/PlayfairDisplay-Bold.ttf') format('truetype');
+}
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.brand {
+  font-family: 'Playfair Display', serif;
+}
+
+.payment td, .totals td {
+  font-family: 'Roboto Mono', monospace;
+}
